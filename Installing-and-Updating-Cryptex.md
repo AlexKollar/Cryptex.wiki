@@ -13,7 +13,7 @@ mkdir ~/git && cd ~/git
 ```
 2. Clone the repository into a folder of your choosing. (I usually make a git folder in my home directory.)  
 ```
-git clone https://SSGorg/Cryptex
+git clone https://github.com/SSGorg/Cryptex
 ```
 3. Navigate to the newly cloned Cryptex folder
 ```
