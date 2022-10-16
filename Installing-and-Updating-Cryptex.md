@@ -1,4 +1,4 @@
-### Forward or Why should I install it?
+### Forward and / or Why should I install it?
 Are you getting tired of having to navigate to the /path/to/Cryptex/src to launch Cryptex. Good news, we have an easy to use installer that allows you to **launch Cryptex from anywhere on the command line.** -- Neat!  
   
 Installing also makes using **Cryptex syntax** simpler as well as a command looks like:  
