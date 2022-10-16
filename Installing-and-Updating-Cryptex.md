@@ -11,7 +11,7 @@ Lets get into it.
 ```
 mkdir ~/git && cd ~/git
 ```
-2. Clone the repository into a folder of your choosing. (I usually make a git folder in my home directory.)  
+2. Clone the repository into a folder you just made. 
 ```
 git clone https://github.com/SSGorg/Cryptex
 ```
