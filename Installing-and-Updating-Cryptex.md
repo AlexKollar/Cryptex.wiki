@@ -35,7 +35,7 @@ cryptex
 > If all of this was done correctly you should now see the Cryptex menu.  
   
 ### Updating Cryptex  
-When we release a new 'patch' or numbered version to Cryptex you will be notified when you launch Cryptex and given the option to update on the spot. No hassle necessary. 
+When we release a new 'patch' or numbered version to Cryptex you will be notified when you launch Cryptex and will be given the option to update on the spot. No hassle necessary. 
 
 ### The Hackers Method of Updating
 There is a second way to update Cryptex but this is more if you are using 'bleeding edge' Cryptex.  
