@@ -2,6 +2,18 @@
 There are two main ways to use Cryptex's syntax.  
 I'm going to focus on how you use Cryptex once it is installed first.
 
+### Getting help  
+Say you forget the syntax of a cipher. 
+1. launch the menu
+```
+cryptex
+```
+2. Find a short code you want to know more about and use it with no arguments
+```
+cryptex cc
+```
+This will output all of the options and arguments for the chosen cipher. 
+
 ### Encrypting with Cryptex
 1. Encrypting with text on the fly
 ```
