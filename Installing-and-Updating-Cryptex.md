@@ -1,6 +1,5 @@
 ### Forward  
-So you are getting tired of having to navigate to the Cryptex/src folder to launch Cryptex.  
-Good news, we have an automated installer so you can launch Cryptex from anywhere on the command line.  
+So you are getting tired of having to navigate to the Cryptex/src folder to launch Cryptex. Good news, we have an automated installer so you can launch Cryptex from anywhere on the command line.  
 Lets get into it. 
 ### Pre-Install Requirements: 
 * Python3 
