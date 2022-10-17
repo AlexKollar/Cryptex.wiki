@@ -25,7 +25,8 @@ touch example.txt && echo "This is some text" > example.txt
 ```
 python3 loki.py -encrypt
 ```
-> You will notice that it generates a fernet.key. **DO NOT LOSE THIS AS YOU WILL NOT BE ABLE TO DECRYPT DATA WITHOUT IT.**
+> You will notice that it generates a fernet.key - **DO NOT LOSE THIS, AS YOU WILL NOT BE ABLE TO DECRYPT DATA WITHOUT IT.**
+> It'll generate a new key for each directory you run the loki.py in, do not remove the directories key unless you've decrypted the data in that directory first.
 4. Decrypt
 ```
 python3 loki.py -decrypt
