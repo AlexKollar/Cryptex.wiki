@@ -1,6 +1,7 @@
-## Working with template.py  
+## Adding new Ciphers.  
 So you are interested in adding a new cipher to Cryptex?
 We have packaged a template file into Cryptex's source.  
+  
 1. Head over to `/path/to/Cryptex/src/cipher/ciphers`
 2. Open `template.py` in your favorite code editor. 
 3. Edit the code as per explained in the comments. 
@@ -62,3 +63,5 @@ class Template(Cipher): #make sure you change this from text to your cipher
 
 ```
   
+## Cryodes  
+Coming Soon...ish.
