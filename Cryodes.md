@@ -31,3 +31,12 @@ python3 loki.py -encrypt
 ```
 python3 loki.py -decrypt
 ```
+
+ Standalone available at: [https://github.com/ItsJustShepherd/Loki](https://github.com/ItsJustShepherd/Loki)
+
+# Cryode 2 - Netjack
+Netjack is an early-development password/wordlist generator that comes with a pre-setup configuration capable of exploiting a potential *960,000*, or north of **one-million Netgear routers** with number variations applied, due to an innate security flaw in their security key generation by factory-default.
+ As such we here at SSG managed to crack 5-netgear routers within 45-minutes using our curated generator - bespoke and purpose built to attack the flawed Netgear WPA-PBKDF2-PMKID+EAPOL captures, however it is you get them is your choice but we always opt you go the legal route and attack your own systems!
+
+Along with the pre-built Netgear wordlist usable for router exploitation (*notably the Nighthawk series*) we've also began a community powered password wordlist coined 'cryptlist' which we'll be adding to as time goes by.
+ As mentioned right now it's early-dev as of 10/12/2022 and pushed by Shepherd, with programming support from Marvhus. It marks the second installation to the Cryode series. 
